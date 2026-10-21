@@ -22,13 +22,15 @@ const MESS_MENU = {
       "Salad",
     ],
   },
+
   Tuesday: {
-    Morning: ["Samosa & Chhole", "Milk", "Tea", "Chutney"],
+    Morning: ["Samosa", "Chhole", "Milk", "Tea", "Chutney"],
     Afternoon: ["Rice", "Roti", "Chana Dal", "Aloo Matar Ki Sabzi", "Salad"],
-    Evening: ["Rice Fry", "Manchurian", "Roti", "Rabdi", "Jalebi", "Salad"],
+    Evening: ["Fried Rice", "Manchurian", "Roti", "Rabdi", "Jalebi", "Salad"],
   },
+
   Wednesday: {
-    Morning: ["Maggie", "Tea", "Milk"],
+    Morning: ["Halwa Chana", "Tea", "Milk"],
     Afternoon: [
       "Pulao",
       "Rice",
@@ -40,11 +42,12 @@ const MESS_MENU = {
     ],
     Evening: ["Rice", "Roti", "Arhar Dal", "Sabzi", "Gujiya", "Salad"],
   },
+
   Thursday: {
     Morning: ["Dahi Jalebi", "Poha", "Tea"],
     Afternoon: ["Rice", "Roti", "Besan Kadhi", "Arhar Dal", "Sabzi", "Salad"],
     Evening: [
-      "Puri + Bhature/Kachori",
+      "Puri + Kachori",
       "Chhole",
       "Rice",
       "Kheer",
@@ -53,6 +56,7 @@ const MESS_MENU = {
       "Salad",
     ],
   },
+
   Friday: {
     Morning: ["Bread Pakoda", "Garlic-Tomato Ki Chutney", "Milk", "Tea"],
     Afternoon: [
@@ -72,8 +76,9 @@ const MESS_MENU = {
       "Salad",
     ],
   },
+
   Saturday: {
-    Morning: ["Tikki", "Milk", "Tea"],
+    Morning: ["Daliya Chana", "Milk", "Tea"],
     Afternoon: [
       "Pulao",
       "Rice",
@@ -86,10 +91,18 @@ const MESS_MENU = {
     ],
     Evening: [],
   },
+
   Sunday: {
-    Morning: ["Aalo Parathe", "Lassi", "Tea"],
+    Morning: ["Aloo Parathe", "Lassi", "Tea"],
     Afternoon: ["Veg Biryani", "Papad", "Chutney", "Raita", "Salad"],
-    Evening: ["Rice", "Roti", "Mithai", "Salad", "Anda Curry/Rajma"],
+    Evening: [
+      "Rice",
+      "Roti",
+      "Mithai",
+      "Salad",
+      "Anda Curry/Rajma",
+      "Arhar Dal",
+    ],
   },
 };
 
