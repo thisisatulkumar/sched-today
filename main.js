@@ -17,7 +17,7 @@ const MESS_MENU = {
       "Rice",
       "Roti",
       "Aloo Soya Bean Sabzi",
-      "Masoor Dal",
+      "Chhola",
       "Custard",
       "Salad",
     ],
@@ -36,7 +36,7 @@ const MESS_MENU = {
       "Rice",
       "Paneer",
       "Raita",
-      "Tandoori Roti",
+      "Roti",
       "Salad",
       "Aloo Fries",
     ],
@@ -58,7 +58,7 @@ const MESS_MENU = {
   },
 
   Friday: {
-    Morning: ["Bread Pakoda", "Garlic-Tomato Ki Chutney", "Milk", "Tea"],
+    Morning: ["Upma", "Milk", "Tea"],
     Afternoon: [
       "Rice",
       "Roti",
@@ -67,14 +67,7 @@ const MESS_MENU = {
       "Mushroom Ki Sabzi",
       "Salad",
     ],
-    Evening: [
-      "Rice Fry",
-      "Kali Masoor Dal",
-      "Sabzi",
-      "Roti",
-      "Moong Dal Ka Halwa",
-      "Salad",
-    ],
+    Evening: ["Rice Fry", "Kali Masoor Dal", "Sabzi", "Roti", "Sweet", "Salad"],
   },
 
   Saturday: {
@@ -82,7 +75,7 @@ const MESS_MENU = {
     Afternoon: [
       "Pulao",
       "Rice",
-      "Roti",
+      "Tandoori Roti",
       "Paneer",
       "Raita",
       "Sabzi",
@@ -93,12 +86,12 @@ const MESS_MENU = {
   },
 
   Sunday: {
-    Morning: ["Aloo Parathe", "Lassi", "Tea"],
+    Morning: ["Aloo Parathe", "Milk", "Tea"],
     Afternoon: ["Veg Biryani", "Papad", "Chutney", "Raita", "Salad"],
     Evening: [
       "Rice",
       "Roti",
-      "Mithai",
+      "Sweet",
       "Salad",
       "Anda Curry/Rajma",
       "Arhar Dal",
